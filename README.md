@@ -49,3 +49,9 @@ A small RAG endpoint, `GET /ask?q=...`, for a public developer knowledge base. T
 ## Submission
 
 Push your branch to **your own fork** and submit your **repository link**. Do not open a Pull Request against this repository. Include in your README: your `npm test` output, the five live responses (mark the unanswerable one), and a short paragraph on citation membership versus claim support. Never commit `.env` or credentials.
+## Validation
+
+The project tests were run successfully using:
+
+```bash
+npm test
